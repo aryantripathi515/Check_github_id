@@ -1,0 +1,92 @@
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        html,
+        body {
+            height: 100%;
+            width: 100%;
+            background-color: #1c2025;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            height: 65vh;
+            width: 35vw;
+            border: 1px solid #fff;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .logo {
+            margin: 5px;
+            height: 25px;
+            width: 25px;
+            object-fit: cover;
+            object-position: center;
+            filter: invert(100%);
+        }
+
+
+        .container h1 {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 15px;
+        }
+
+        @media (max-width:750px) {
+            .container {
+                width: 60vw;
+                height: 70vh;
+            }
+        }
+
+        .card h1 {
+            font-size: 1rem;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: #fff;
+            margin-bottom: 5px;
+        }
+
+        .card img {
+            padding: 10px;
+            height: 100px;
+            margin-bottom: 5px;
+            object-fit: cover;
+            object-position: center;
+        }
+
+        #bor {
+            border: 1px solid #fff;
+        }
+
+        #form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        #form input {
+            padding: 5px;
+            margin-bottom: 5px;
+            background-color: transparent;
+            text-align: center;
+            color: #fff;
+            border: 0.5px solid #fff;
+        }
+
+        #form button {
+            background-color: #238636;
+            padding: 5px;
+            border: none;
+        }
